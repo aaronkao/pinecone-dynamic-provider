@@ -1,0 +1,7 @@
+name: pinecone-provider
+runtime: 
+  name: python
+  options:
+    toolchain: uv
+    virtualenv: .venv
+description: A Pulumi program to deploy a Pinecone Assistant
